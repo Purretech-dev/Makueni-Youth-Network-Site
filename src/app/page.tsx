@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { ArrowRight, BookOpen, HandHeart, Megaphone, UsersRound } from "lucide-react";
+import NumberGear from "./components/NumberGear";
 
 const programs = [
   {
@@ -65,6 +66,8 @@ export default function Home() {
           ))}
         </div>
       </section>
+
+      <NumberGear />
 
       <section className="section">
         <div className="section-inner">
